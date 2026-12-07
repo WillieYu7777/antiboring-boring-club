@@ -6,9 +6,10 @@ on:
     - cron: '23 5,17 * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
+  models: read
 concurrency:
   group: madrid-pages
   cancel-in-progress: false
@@ -17,22 +18,38 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate curiosity generator
+        run: python scripts/update_ideas.py --self-test
       - name: Refresh official events
-        id: refresh
+        id: events
         run: python scripts/update_events.py
         continue-on-error: true
-      - name: Keep last deployment if a scheduled refresh fails
-        if: steps.refresh.outcome == 'failure' && github.event_name == 'schedule'
-        run: exit 1
+      - name: Refresh due idea decks with GitHub Models
+        id: ideas
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_ideas.py
+        continue-on-error: true
+      - name: Preserve successful data refreshes in main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/events.json data/ideas.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh curiosity archive and Madrid events'
+            git push origin HEAD:main
+          fi
       - uses: actions/configure-pages@v5
       - name: Assemble static site
         run: |
           mkdir -p _site/data
           cp index.html _site/
-          cp data/events.json _site/data/
+          cp data/events.json data/ideas.json _site/data/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

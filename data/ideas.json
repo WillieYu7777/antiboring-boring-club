@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-12-07T18:00:00+00:00",
+  "last_success": {},
+  "cards": [
+    {
+      "id": "958fec2a067bfd9d5281",
+      "deck": "now",
+      "title": "Conduct an unofficial weather interview",
+      "description": "Ask yourself what the weather would say if it were being interviewed on the evening news. Give it one sentence.",
+      "hint": "Anywhere · 30 sec",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "536e5c5fe7d512303a3d",
+      "deck": "now",
+      "title": "Give a tiny object a museum label",
+      "description": "Choose an ordinary object within reach. Imagine its museum label in the year 2500.",
+      "hint": "Anywhere · 1 min",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "c5a57010b84fe380cbfd",
+      "deck": "1",
+      "title": "Would a perfect memory destroy nostalgia?",
+      "description": "Imagine remembering every second of a childhood summer with perfect accuracy. Would remembering it still feel like longing?",
+      "hint": "Compare memory as an archive with memory as a reconstruction.",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "d0776a97d80883ed96c1",
+      "deck": "2",
+      "title": "Go on a one-colour expedition",
+      "description": "Choose a colour you rarely notice. On your next walk, find it in three entirely different materials.",
+      "hint": "Try oxblood, celadon, or Prussian blue.",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "0ab8665351606129263c",
+      "deck": "5",
+      "title": "Write the minutes of a secret meeting of teaspoons",
+      "description": "Give three objects in your kitchen a disagreement, a motive, and an absurd resolution.",
+      "hint": "Try a 100-word miniature in the style of a bureaucratic memo.",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "c3a5cb1fd9c437921cf7",
+      "deck": "6",
+      "title": "Learn a simple bookbinding stitch",
+      "description": "Fold four sheets into a tiny booklet and try a three-hole pamphlet stitch using safe tools.",
+      "hint": "Search for three-hole pamphlet stitch tutorials from a library or craft educator.",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    },
+    {
+      "id": "79eb9fa298d68280e840",
+      "deck": "7",
+      "title": "What do you call sophisticated because it is difficult?",
+      "description": "Recall a work of art you dismissed and another you admired. Consider whether difficulty was doing too much of the judging.",
+      "hint": "Compare accessibility, complexity, and depth as separate qualities.",
+      "date": "2026-12-07",
+      "origin": "Editorial starter"
+    }
+  ]
+}
